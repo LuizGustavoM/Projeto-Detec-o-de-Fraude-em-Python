@@ -1,4 +1,4 @@
-# 💳 Detecção de Fraude em Cartão de Crédito
+# Detecção de Fraude em Cartão de Crédito
 
 Projeto desenvolvido para o desafio da DIO de Machine Learning aplicado à detecção de fraudes em transações reais de cartão de crédito.
 
